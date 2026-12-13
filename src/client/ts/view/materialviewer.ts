@@ -34,7 +34,7 @@ const source2Params = new Map<string, Source2Param>([
 	['g_tMasks2', { i18n: '#masks2', type: Source2Type.Texture, main: true }],
 	['g_tDetail', { i18n: '#detail1', type: Source2Type.Texture, main: true, subVariables: ['g_flDetailBlendFactor', 'g_flDetailTexCoordRotation', 'g_vDetail1ColorTint', 'g_vDetailTexCoordOffset', 'g_vDetailTexCoordScale'] }],
 	['g_tDetail2', { i18n: '#detail2', type: Source2Type.Texture, main: true }],
-	['g_tFresnelWarp', { i18n: '#fresnel_waarp', type: Source2Type.Texture, main: true }],
+	['g_tFresnelWarp', { i18n: '#fresnel_warp', type: Source2Type.Texture, main: true }],
 	['g_tNormal', { i18n: '#normal', type: Source2Type.Texture, main: true }],
 	['g_tCubeMap', { i18n: '#cube_map', type: Source2Type.Texture, main: true }],
 	['g_tAmbientOcclusion', { i18n: '#ambient_occlusion', type: Source2Type.Texture, main: true }],

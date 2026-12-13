@@ -16,7 +16,7 @@ export class TaskRunner {
 	static #running = true;
 	static #processing = false;
 	static #channel = new MessageChannel();
-	static #eventTarget = new EventTarget();
+	static readonly #eventTarget = new EventTarget();
 
 	static {
 		this.#channel.port1.onmessage = () => this.#process();

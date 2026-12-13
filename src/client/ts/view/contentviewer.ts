@@ -600,6 +600,7 @@ function vtfToTextureFlags(vtf: Source1Vtf, texture: Texture) {
 	texture.setParam({ name: 'wraps', type: TextureParamType.TextureWrap, i18n: '#wrap_s', value: vtf.getFlag(TEXTUREFLAGS_CLAMPS) ? TextureWrap.Clamp : TextureWrap.Repeat });
 	texture.setParam({ name: 'wrapt', type: TextureParamType.TextureWrap, i18n: '#wrap_t', value: vtf.getFlag(TEXTUREFLAGS_CLAMPT) ? TextureWrap.Clamp : TextureWrap.Repeat });
 	texture.setParam({ name: 'srgb', type: TextureParamType.Boolean, i18n: '#srgb', value: vtf.getFlag(TEXTUREFLAGS_SRGB) });
+	texture.setParam({ name: 'presrgb', type: TextureParamType.Boolean, i18n: '#presrgb', value: vtf.getFlag(0x80000) });
 	texture.setParam({ name: 'normal', type: TextureParamType.Boolean, i18n: '#normal', value: vtf.getFlag(TEXTUREFLAGS_NORMAL) });
 	texture.setParam({ name: 'format', type: TextureParamType.TextureFormat, i18n: '#format', value: vtf.getImageFormat() });
 

@@ -75,7 +75,7 @@ export class TaskManager extends SiteElement {
 					}
 				}),
 				createElement('button', {
-					i18n: '#concat_vmts',
+					i18n: '#merge_vmts',
 					$click: () => {
 						if (!this.#root) {
 							return;

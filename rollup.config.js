@@ -4,8 +4,15 @@ import terser from '@rollup/plugin-terser';
 import typescript from '@rollup/plugin-typescript';
 import copy from 'rollup-plugin-copy';
 import css from 'rollup-plugin-import-css';
+import { buildTranslations } from 'translations';
 
 const isProduction = process.env.BUILD === 'production';
+const doTranslations = process.env.TRANSLATIONS === 'true';
+
+if (doTranslations) {
+	console.info('Building translations');
+	await buildTranslations('./src/client/json/i18n/translations.json', './src/client/json/i18n/', undefined, '\t');
+}
 
 export default [
 	{

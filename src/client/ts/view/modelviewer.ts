@@ -24,7 +24,7 @@ export class ModelViewer extends SiteElement {
 	#htmlViewer?: HTMLElement;
 	#htmlMaterials?: HTMLElement;
 	#htmlSkinSelector?: HTMLHarmonyRadioElement;
-	#htmlSkins?: HTMLHarmonyRadioElement;
+	#htmlSkins?: HTMLElement;
 	#repository: string = '';
 	#path: string = '';
 	#scenes = new Map2<string, string, SceneModel>();
@@ -67,7 +67,7 @@ export class ModelViewer extends SiteElement {
 							class: 'selector',
 							$change: (event: CustomEvent) => this.#selectSkin((event as CustomEvent).detail.value),
 						}) as HTMLHarmonyRadioElement,
-						this.#htmlSkins = createElement('div', { class: 'skins' }) as HTMLHarmonyRadioElement,
+						this.#htmlSkins = createElement('div', { class: 'skins' }),
 					],
 				}),
 			]
